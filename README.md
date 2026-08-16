@@ -20,4 +20,4 @@ O CSV deve conter as colunas `quantidade` e `valor`.
 | valor      | valor total do item          |
 
 Esse projeto é um exemplo simples para praticar o fluxo de pull request,
-então sintam-se a vontade para propor melhorias pequenas.
+então sintam-se à vontade para propor melhorias pequenas.
